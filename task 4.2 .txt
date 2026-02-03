@@ -1,0 +1,29 @@
+code:
+
+#!/bin/bash
+
+sed -i '5,$ {/welcome/ s/give/learning/g }' task4.txt
+
+output:
+
+dhanu@DESKTOP-3UF45SP:~/task$ vi task4.txt
+dhanu@DESKTOP-3UF45SP:~/task$ cat task4.txt
+hello
+hi
+give
+welcome give
+welcome give
+hello give
+welcome give
+
+dhanu@DESKTOP-3UF45SP:~/task$ vi taskf.sh
+dhanu@DESKTOP-3UF45SP:~/task$ chmod +x taskf.sh
+dhanu@DESKTOP-3UF45SP:~/task$ ./taskf.sh
+dhanu@DESKTOP-3UF45SP:~/task$ cat task4.txt
+hello
+hi
+give
+welcome give
+welcome learning
+hello give
+welcome learning

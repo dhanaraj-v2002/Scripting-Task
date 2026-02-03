@@ -1,0 +1,22 @@
+Script :
+
+#!/bin/bash
+
+code=$(curl -s -o /dev/null -w "%{http_code}" https://guvi.in)
+
+echo "HTTP status code : $code"
+
+if [ "$code" -eq 200 ]; then
+    echo "Success : Website is reachable"
+else
+    echo "Failure : Website is not reachable"
+fi
+
+
+Output:
+
+dhanu@DESKTOP-3UF45SP:~$ vi task4.sh
+dhanu@DESKTOP-3UF45SP:~$ ./task4.sh
+HTTP status code : 301
+Failure : Website is not reachable
+dhanu@DESKTOP-3UF45SP:~$
